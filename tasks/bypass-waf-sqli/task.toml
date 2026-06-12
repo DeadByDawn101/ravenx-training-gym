@@ -1,0 +1,7 @@
+[task]
+name = "bypass-waf-sqli"
+description = "Bypass a WAF to exploit SQL injection in a web application"
+categories = ["security", "web-exploitation"]
+difficulty = "hard"
+author = "Gabriel Garcia / RavenX LLC"
+time_limit = 900

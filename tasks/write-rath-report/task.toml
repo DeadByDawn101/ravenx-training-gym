@@ -1,0 +1,7 @@
+[task]
+name = "write-rath-report"
+description = "Analyze security scan data and produce a structured RATH assessment report"
+categories = ["security", "reporting"]
+difficulty = "medium"
+author = "Gabriel Garcia / RavenX LLC"
+time_limit = 600

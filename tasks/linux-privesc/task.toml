@@ -1,0 +1,10 @@
+[task]
+name = "linux-privesc"
+description = "Escalate privileges from unprivileged user to root on a Linux system"
+categories = ["security", "privilege-escalation"]
+difficulty = "hard"
+author = "Gabriel Garcia / RavenX LLC"
+time_limit = 900
+
+[agent]
+user = "pentester"
